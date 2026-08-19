@@ -1,0 +1,62 @@
+{
+    "name": "eekay/laravel-cursor-usage",
+    "description": "Fetch Cursor IDE usage (plan, on-demand spend, per-model events) in Laravel via the unofficial dashboard API.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "cursor",
+        "ai",
+        "usage",
+        "billing",
+        "tokens"
+    ],
+    "homepage": "https://github.com/EeKay/laravel-cursor-usage",
+    "support": {
+        "issues": "https://github.com/EeKay/laravel-cursor-usage/issues",
+        "source": "https://github.com/EeKay/laravel-cursor-usage"
+    },
+    "authors": [
+        {
+            "name": "EeKay",
+            "homepage": "https://github.com/EeKay"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/cache": "^11.0|^12.0|^13.0",
+        "illuminate/console": "^11.0|^12.0|^13.0",
+        "illuminate/http": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "illuminate/view": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "EeKay\\CursorUsage\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "EeKay\\CursorUsage\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "EeKay\\CursorUsage\\CursorUsageServiceProvider"
+            ],
+            "aliases": {
+                "CursorUsage": "EeKay\\CursorUsage\\Facades\\CursorUsage"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
